@@ -164,6 +164,12 @@ latest remote CI result.
 
 ## Project status
 
-The initial seven development milestones are implemented. The project owner
-reported that 25 tests passed locally on November 4, 2026. Remote CI status is
-shown in the GitHub Actions tab.
+The initial eight development milestones (Days 1–8) are implemented.
+
+**Day 9 — Local verification (November 15, 2026):**
+- Installed the project in editable mode using Python 3.14.8.
+- Ran the full test suite: **33 tests passed**.
+- Confirmed CLI help and a live Hugging Face revision check for `ylecun/mnist` on `main`, resolving to commit `77f3279092a1c1579b2250db8eafed0ad422088c`.
+- Confirmed the local `main` branch is synchronized with `origin/main` and the working tree is clean.
+
+GitHub Actions also passed all **33 tests** on Python 3.11 and Python 3.12.

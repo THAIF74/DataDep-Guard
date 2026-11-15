@@ -33,7 +33,7 @@ to configurable policies.
 
 ## Implemented status
 
-All seven planned development milestones are implemented:
+All eight planned development milestones are implemented:
 
 1. **Day 1 — Project foundation:** package structure and initial scope.
 2. **Day 2 — Dataset dependency scanner:** validate the dataset configuration.
@@ -42,16 +42,19 @@ All seven planned development milestones are implemented:
 5. **Day 5 — Snapshot manifests:** record local file paths, sizes, and SHA-256 checksums.
 6. **Day 6 — Dataset change detection:** compare manifests and report added, removed, modified, and unchanged files.
 7. **Day 7 — Policy configuration and CI exit codes:** enforce configurable scan policies and return predictable exit codes for CI use.
+8. **Day 8 — Remote revision verification:** verify that Hugging Face revisions resolve to the expected commit SHA.
 
 ## Verification status
 
-The project owner reported a local test run on **November 4, 2026**:
-**25 tests passed in 0.76 seconds** using Python 3.11.9.
+**Day 9 — Local verification completed on November 15, 2026.**
 
-A GitHub Actions workflow is being added to run the test suite automatically
-on pushes and pull requests. The remote workflow result must be checked in
-the GitHub Actions tab; a local passing test run does not prove that remote
-CI has passed.
+- Project installed successfully in editable mode using Python 3.14.8.
+- Local test suite: **33 tests passed**.
+- CLI help command worked successfully.
+- Live Hugging Face verification of `ylecun/mnist` on `main` resolved to commit `77f3279092a1c1579b2250db8eafed0ad422088c`.
+- Local `main` was synchronized with `origin/main`, with a clean working tree.
+
+GitHub Actions also passed **33 tests on Python 3.11** and **33 tests on Python 3.12**.
 
 ## Current limitations
 - The tool checks public Hugging Face dataset revisions; remote checks require network access.
